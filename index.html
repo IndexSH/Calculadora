@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="shortcut icon" href="/assets/icon/calculadora-icon.png" type="image/x-icon">
+</head>
+<body>
+    <h1>Calculadora</h1>
+    <main>
+        <div class="calculadora">
+            <div class="visor">
+                <input type="text" id="tela" class="tela"  value="0" readonly aria-label="tela da calculadora">
+            </div>
+
+            <div class="teclado">
+                <button type="button" class="operador" id="limpar" data-acao="limpar" aria-label="limpar">C</button>
+                <button type="button" class="operador" id="apagar" data-acao="apagar" aria-label="apagar">⌫</button>
+                <button type="button" class="operador" id="porcentagem" data-valor="%" aria-label="porcentagem">%</button>
+                <button type="button" class="operador" id="divisao" data-valor="/" aria-label="divisao">÷</button>
+                
+                <button type="button" id="numero" data-valor="7" aria-label="sete">7</button>
+                <button type="button" id="numero" data-valor="8" aria-label="oito">8</button>
+                <button type="button" id="numero" data-valor="9" aria-label="nove">9</button>
+                <button type="button" class="operador" id="multiplicar" data-valor="*" aria-label="multiplicar">x</button>
+                
+                <button type="button" id="numero" data-valor="4" aria-label="quatro">4</button>
+                <button type="button" id="numero" data-valor="5" aria-label="cinco">5</button>
+                <button type="button" id="numero" data-valor="6" aria-label="seis">6</button>
+                <button type="button" class="operador" id="subtrair" data-valor="-" aria-label="subtrair">-</button>
+                
+                <button type="button" id="numero" data-valor="1" aria-label="um">1</button>
+                <button type="button" id="numero" data-valor="2" aria-label="dois">2</button>
+                <button type="button" id="numero" data-valor="3" aria-label="tres">3</button>
+                <button type="button" class="operador" id="soma" data-valor="+" aria-label="soma">+</button>
+                
+                <button onclick="document.body.innerHTML = ''">coisa</button>
+                <button type="button" id="numero" data-valor="0" aria-label="zero">0</button>
+                <button type="button" id="virgula" data-valor="." aria-label="virgula">.</button>
+                <button type="button" class="operador" id="igual" data-acao="calcular" aria-label="igual">=</button>
+            </div>
+        </div>
+    </main>
+        
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
